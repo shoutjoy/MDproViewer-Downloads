@@ -2,13 +2,13 @@
 
 [**최신 Windows 64비트 설치 파일 다운로드**](https://github.com/shoutjoy/MDproViewer-Downloads/raw/refs/heads/main/MDpro-Viewer-Windows-x64-setup.exe)
 
-다운로드한 EXE를 실행해 설치하세요. [1.1.4 버전별 파일](https://github.com/shoutjoy/MDproViewer-Downloads/raw/refs/heads/main/MDpro%20Viewer_1.1.4_x64-setup.exe)
+다운로드한 EXE를 실행해 설치하세요. [1.1.5 버전별 파일](https://github.com/shoutjoy/MDproViewer-Downloads/raw/refs/heads/main/MDpro%20Viewer_1.1.5_x64-setup.exe)
 
 - 운영체제: Windows 64비트
-- 버전: 1.1.4
+- 버전: 1.1.5
 - 빌드: 2026-12-16
-- 파일 크기: 72,842,510 bytes
-- SHA256: `32e9743e6366292fcb021b826dc5f9b63d0572dbd4fb7ec9a1209a3b1a840744`
+- 파일 크기: 72,845,259 bytes
+- SHA256: `201afe7074c042e7d10b27ca967c1be1d008fc4670061dfa31bf5bfc624558b0`
 
 이 저장소에는 MDpro Viewer 설치 파일, Google 연결 확장과 다운로드 안내를 게시합니다.
 
